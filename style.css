@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.container{
+    height: 400px;
+    width: 90%;
+    background-color: brown;
+}
+
+h1{
+    text-align: center;
+    padding-top: 10px;
+
+}
+
+#change{
+    border-radius: 7px;
+    padding: 10px 15px;
+    font-size: 1.7rem;
+    border:none;
+    color: white;
+    background: rgb(86, 86, 218);
+}
+
+#change:hover{
+    background-color: darkblue;
+
+}
